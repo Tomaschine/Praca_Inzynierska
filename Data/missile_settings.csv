@@ -1,0 +1,2 @@
+shahed_cost,ballistic_cost,defensive_missile_cost,amount_of_drones,amount_of_ballistic_missiles,defenders_ammunition,defense_cooldown,defense_reload_time,defense_speed,shahed_speed,shahed_effectors,ballistic_speed,ballistic_acc,ballistic_effectors
+800,3000,1000,40,20,40,15,15,50.0,10.0,2,200.0,288.0,3
